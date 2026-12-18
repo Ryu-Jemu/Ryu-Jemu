@@ -34,7 +34,7 @@
   - **핵심 내용**: URLLC·eMBB 가입자 이탈과 QoS를 고려한 연속 가격 결정 MDP 정식화 및 이탈 배수(`m=1` vs `m=3`) 조건별 `PPO`·`SAC`·`TD3`·고정 정책 비교, 이후 내생 QoS·SLA 제약 CMDP(`PPO-Lagrangian`)로 학술지(KTCCS) 확장 ([연구 저장소](https://github.com/Ryu-Jemu/ask2026-network-pricing))
 - **2025 한양대학교 SW·ICT·AI 종합학술대회 최우수상** (`2025.12`, 총장상 · 6인 팀 Dartoo)
   - **발표명**: *Dart OpenAPI를 이용한 개인 투자자 대상 금융 비서 시스템 디자인*
-  - **핵심 내용**: 전자공시 원문 자동 수집·다중 인코딩 정규화, 구조화 JSON 3줄 요약 검증 및 관심 기업 알림 파이프라인 설계 ([선행 통합 PoC](https://github.com/Ryu-Jemu/dartoo-ingestion-poc))
+  - **핵심 내용**: 전자공시 원문 자동 수집·다중 인코딩 정규화, 구조화 JSON 3줄 요약 검증 및 관심 기업 알림 파이프라인 설계 ([팀 조직 `team-dartoo`](https://github.com/team-dartoo))
 - **AI_TOP_100 CAMPUS 본선 진출** (`2026.04`, 카카오임팩트·브라이언임팩트 · 예선 약 3,000명 중 본선 100인 선발)
 
 ---
@@ -74,21 +74,6 @@
   - 텍스트·SNS 이미지 주장 추출 → 반박/지지 양측 전속 리서처 RAG(번들 데모 코퍼스 32건·기법 4종) → 검사·변호 3턴 적대 토론 → 판사 재검색 루프 및 반론 카드 생성
 - **핵심 트러블슈팅**
   - **가짜 인용 제거 후 단정 판정 잔존 및 재검색 무한 루프**: 비존재 인용 ID 제거로 근거가 0건이 된 단정 판정을 `INSUFFICIENT`(신뢰도 상한 `0.5`)로 자동 강등하고, 재검색 신규 증거 0건 시 즉시 합성 노드로 종료 단락(오프라인 테스트 22건 통과)
-
-<details>
-<summary><b>선행 AI 시제품 더보기 (2026.04 – 2024.11)</b></summary>
-
-#### [travel-agent-poc](https://github.com/Ryu-Jemu/travel-agent-poc) · `2026.04` (개인)
-- **핵심 스택**: `FastAPI` · `LangGraph` · `Gemini`
-- **핵심 기능**: M.A.P 본 서비스 선행 검증용 9노드 여행 추천 상태 그래프 및 상위 단계 입출력 계약 감사(`audit`) 노드
-- **핵심 트러블슈팅**: 무키 환경 지연 초기화(오프라인 통합 테스트 6건 통과) 및 Gemini 리스트 블록 응답 정규화 파서 적용
-
-#### [wemeet-wealthy-chatbot](https://github.com/Ryu-Jemu/wemeet-wealthy-chatbot) · `2024.11` (일리소프트 WE-Meet 산학 인턴십 연계 · 챗봇 시제품 담당)
-- **핵심 스택**: `Python` · `OpenAI API`
-- **핵심 기능**: 사회초년생 금융 용어·복리 의사결정 보조 대화 루프 및 상담 웹 UI 프로토타입
-- **핵심 트러블슈팅**: 동일 금융 질의 반복 호출 실험으로 범용 LLM 단독 구조의 답변 편차·최신 약관 정합성 한계를 규명하고 환경변수 기반 키 분리 적용
-
-</details>
 
 ---
 
@@ -136,30 +121,14 @@
 - **핵심 트러블슈팅**
   - **해외 러너 공공데이터 IP 차단 무음 성공 및 암야 지수 경계 오차**: 연결 실패 시 종료 코드 `75` 반환으로 새 러너 최대 3회 재시도·조기 중단을 적용하고, 온전한 암야 1시간 필터·단일 반올림(ADR-019)으로 지수 일관성 확보
 
-### [Dartoo · 전자공시 AI 금융 비서](https://github.com/team-dartoo) & [dartoo-ingestion-poc](https://github.com/Ryu-Jemu/dartoo-ingestion-poc) · `2025.07 – 2026.07`
-- **역할 / 형태**: 6인 팀 내 백엔드 4서비스(수집·공시·요약·알림) 구현·안정화 및 Spring 사용자 알림 API 확장
+### [Dartoo · 전자공시 AI 금융 비서](https://github.com/team-dartoo) · `2025.07 – 2026.07`
+- **역할 / 형태**: 6인 팀 내 백엔드 4서비스(수집·공시·요약·알림) 구현·안정화 및 Spring 사용자 알림 API 확장 (`team-dartoo` 조직 공개)
 - **연계 학술 성과**: **2025 한양대학교 SW·ICT·AI 종합학술대회 최우수상(총장상)** (*Dart OpenAPI를 이용한 개인 투자자 대상 금융 비서 시스템 디자인*)
 - **핵심 스택**: `FastAPI` · `Spring Boot` · `RabbitMQ`
 - **핵심 기능**
   - DART 공시 폴링·다중 인코딩(`cp949`/`euc-kr`/`utf-8`) 정규화·MinIO 적재, JSON 스키마 검증 3줄 요약 및 Spring 사용자 북마크 연동 Bulk 알림 파이프라인
 - **핵심 트러블슈팅**
   - **DART `014`(파일 미준비) 영구 실패 오분류 및 브로커 지연 기동**: Redis ZSET·Hash 기반 단계별 지연 재조회(`5분·30분·5시간`, 성공 후 제거·일일 쿼터 공유)와 RabbitMQ 지수 백오프 지연 재연결·DLQ 중복 방지 적용
-
-### [unity-ar-drawing](https://github.com/Ryu-Jemu/unity-ar-drawing) · `2026.06`
-- **역할 / 형태**: 개인 기술 검증 시제품
-- **핵심 스택**: `Unity 6` · `AR Foundation` · `MediaPipe`
-- **핵심 기능**
-  - XR Simulation 평면·고정 깊이 투영 및 스트로크별 `ARAnchor` 공간 고정과 macOS 웹캠 검지·엄지 핀치 드로잉 분리 검증
-- **핵심 트러블슈팅**
-  - **Unity `6000.1+` uGUI 충돌 및 단안 깊이 모호성**: `6000.0 LTS` 고정·`HandSpike` 프로젝트 격리·`inputsystem` 매니페스트 명시로 컴파일 충돌을 해결하고 SLAM 추적과 실카메라 손 인식을 독립 경로로 검증
-
-### [oauth-jwt-poc](https://github.com/Ryu-Jemu/oauth-jwt-poc) · `2026.04`
-- **역할 / 형태**: 개인 인증 서버 선행 검증
-- **핵심 스택**: `Spring Boot` · `PostgreSQL` · `JWT`
-- **핵심 기능**
-  - Google ID 토큰 공개키·`aud` 검증, 소셜 계정 Upsert, 자체 Access/Refresh JWT 발급 및 Flyway 스키마 관리
-- **핵심 트러블슈팅**
-  - **Base64URL 패딩 비트로 인한 위조 토큰 테스트 위양성**: 서명 끝자리 문자 변경 시 하위 패딩 비트가 무시되어 동일 바이트로 통과하던 원인을 규명하고 중간 바이트 변조로 교정(테스트 12건 통과)
 
 <details>
 <summary><b>초기 웹 · 협업 · 객체지향 프로젝트 더보기 (2025.06 – 2023.12)</b></summary>
