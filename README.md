@@ -44,7 +44,7 @@
 <a href="https://github.com/we-meet-trip"><img src="https://img.shields.io/badge/Backend-M.A.P-16A085?style=for-the-badge&amp;labelColor=30363D" alt="Backend · M.A.P" /></a>
 <ul>
 <li><b>소개</b> · 기상·장소·경로 연동 공유 원본·개인 편집 격리 여행 MSA</li>
-<li><b>역할</b> · 5인 팀 · MSA 설계 · <a href="https://github.com/we-meet-trip/map-project-hub">Hub</a> · <a href="https://github.com/we-meet-trip/map-project-agent">Agent</a> · 배포 리드 (<code>2026.03–2026.11</code>)</li>
+<li><b>역할</b> · 5인 팀 · MSA 설계 · <a href="https://github.com/we-meet-trip/map-project-infra">Infra</a> · <a href="https://github.com/we-meet-trip/map-project-user">User</a> · <a href="https://github.com/we-meet-trip/map-project-hub">Hub</a> · <a href="https://github.com/we-meet-trip/map-project-agent">Agent</a> 리드 (<code>2026.03–2026.11</code>)</li>
 </ul>
 <p>
 <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot" />
@@ -70,7 +70,7 @@
 <a href="https://github.com/team-dartoo"><img src="https://img.shields.io/badge/Backend-Dartoo-4379F2?style=for-the-badge&amp;labelColor=30363D" alt="Backend · Dartoo" /></a>
 <ul>
 <li><b>소개</b> · 지연 재시도·보상 정리 기반 DART 전자공시 비동기 요약·알림</li>
-<li><b>역할</b> · 6인 팀 · <a href="https://github.com/team-dartoo/dt-service-ingestion">수집</a> · <a href="https://github.com/team-dartoo/dt-service-notification">알림</a> 주도 및 요약·알림 API 구현 (<code>2025.09–2026.07</code>)</li>
+<li><b>역할</b> · 6인 팀 · 공시 수집·조회·알림 MSA 주도 및 <a href="https://github.com/team-dartoo/dt-service-user">사용자 알림 API</a> 구현 (<code>2025.09–2026.07</code>)</li>
 </ul>
 <p>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" />
@@ -106,6 +106,14 @@
 </td>
 </tr>
 </table>
+
+## 🏢 팀 프로젝트 Organizations
+
+- <a href="https://github.com/ZZAN-DRIVE/zzan-drive-pleos"><img src="https://img.shields.io/badge/ZZAN--DRIVE-%EC%A7%A0%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B8%8C-0F172A?style=flat-square&amp;logo=androidauto&amp;logoColor=white" alt="ZZAN-DRIVE" /></a> 현대차그룹 Pleos 차량용 앱 공모전 · [`zzan-drive-pleos`](https://github.com/ZZAN-DRIVE/zzan-drive-pleos) 메인 개발 (`2026.11–2026.12`)
+- <a href="https://github.com/LG-CNS-RAG-Project1/LG-CNS-RAG-Project"><img src="https://img.shields.io/badge/LG--CNS--RAG--Project1-IdeaLens-E67E22?style=flat-square" alt="LG-CNS-RAG-Project1" /></a> 특허·공시·뉴스 사업성 검토 RAG · [`팀 원본(PR 15건)`](https://github.com/LG-CNS-RAG-Project1/LG-CNS-RAG-Project) · [`공개 정제본`](https://github.com/Ryu-Jemu/lgcns-idealens-rag) (`2026.10–2026.12`)
+- <a href="https://github.com/kg-trend"><img src="https://img.shields.io/badge/kg--trend-Fashion%20Planner-DB2777?style=flat-square" alt="kg-trend" /></a> Neo4j 지식그래프·5개 에이전트 `v1.0.0` · [`Orchestrator`](https://github.com/kg-trend/fashion-planner-orchestrator) · [`Trend`](https://github.com/kg-trend/fashion-planner-trend) 주도 (`2026.10–2026.11`)
+- <a href="https://github.com/we-meet-trip"><img src="https://img.shields.io/badge/we--meet--trip-M.A.P-16A085?style=flat-square" alt="we-meet-trip" /></a> 여행 추천 7개 공개 MSA `v1.0.0` · [`Infra`](https://github.com/we-meet-trip/map-project-infra) · [`User`](https://github.com/we-meet-trip/map-project-user) · [`Hub`](https://github.com/we-meet-trip/map-project-hub) · [`Agent`](https://github.com/we-meet-trip/map-project-agent) 리드 (`2026.03–2026.11`)
+- <a href="https://github.com/team-dartoo"><img src="https://img.shields.io/badge/team--dartoo-Dartoo-4379F2?style=flat-square" alt="team-dartoo" /></a> DART 공시 비동기 MSA · [`조직 홈`](https://github.com/team-dartoo) · [`User API`](https://github.com/team-dartoo/dt-service-user) (`수집·조회·요약·알림 MSA 비공개 유지`, `2025.09–2026.07`)
 
 ## 🏅 논문 및 수상
 
